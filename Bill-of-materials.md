@@ -1,0 +1,1 @@
+The following tables contain components needed to assemble the high power USB hub. To overcome the PCB manufacturing cost, and reduce the board size, we employ a couple of surface-mounted components into this module.

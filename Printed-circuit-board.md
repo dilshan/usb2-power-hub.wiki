@@ -21,4 +21,4 @@ The parameters which we used to manufacture the PCB is in the below table:
 
 **Bottom view:**
 
-![PCB Bottom Layer](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/usb-hub-bottom.jpg)
+![PCB Bottom Layer](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/usb-hub-bottom2.jpg)

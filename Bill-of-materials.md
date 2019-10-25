@@ -31,3 +31,15 @@ The following tables contain components needed to assemble the high power USB hu
 | Y1                                  | 12.00MHz Crystal          | 1        | HC-49U Crystal         |
 | SW1, SW2, SW3, SW4                  | 6mm Tactile Switch        | 4        |                        |
 | L1, L2, L3, L4                      | 33μH 3A Toroidal Inductor | 4        |                        |
+
+### ICs and transistors
+
+This section contains a list of ICs and transistors used in the USB morse keyer unit. Most of the transistors (_Q1_ - _Q4_) in this list can replace with substitute components available in the market.
+
+| Designator     | Component   | Quantity | Description                                    | Product page / Datasheet                                                          |
+|----------------|-------------|----------|------------------------------------------------|-----------------------------------------------------------------------------------|
+| U1             | PIC16F630   | 1        | 14-Pin, Flash-Based 8-bit CMOS Microcontroller | https://www.microchip.com/wwwproducts/en/PIC16F630                                |
+| U2             | FE1.1s      | 1        | USB 2.0, High Speed, 4-Port Hub Controller     | https://cdn-shop.adafruit.com/product-files/2991/FE1.1s+Data+Sheet+(Rev.+1.0).pdf |
+| U3, U4, U5, U6 | LM2596T-5.0 | 4        | 150kHz 3A Step-Down Voltage Regulator          | http://www.ti.com/lit/ds/symlink/lm2596.pdf                                       |
+| U7             | KA78M05     | 1        | 3-Terminal, 0.5A, Positive Voltage Regulator   | https://www.mouser.com/datasheet/2/149/LM78M05-889495.pdf                         |
+| Q1, Q2, Q3, Q4 | J3Y (S8050) | 4        | High Current General Purpose NPN transistor    | https://www.zahranvane.com/download/S8050.pdf.3d9e9d17e0eb11df38de344989ecc805    |

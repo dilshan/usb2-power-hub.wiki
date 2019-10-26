@@ -20,3 +20,5 @@ Following the firmware upload, solder rest of the components to the PCB.
 ![Bottom side of the PCB.](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/usb-hub-pcb-bottom2.jpg)
 
 The power regulators of this PCB can fix in either horizontal or vertical positions. The regulator mounting layout depends on the size and style of the heatsink. If regulators are mounting in a horizontal position, then make sure to keep a minimum of 1mm - 1.5mm of spacing between PCB and regulator pins. 
+
+![LM2596-5.0 mounting.](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/lm2596-mounting.JPG)

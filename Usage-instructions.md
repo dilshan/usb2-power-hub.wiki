@@ -15,3 +15,11 @@ According to our observations, this USB hub works in both Linux and Windows oper
 **High power USB hub entry in _Windows 10_ device manager:**
 
 ![Windows 10  device manager](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/hub-windows10.JPG)
+
+### Controlling ports
+
+In this USB hub, the user can restart or control power on/off of the attached peripherals through push buttons. To perform a peripheral reset press push button associated with the port. In this action, USB hub shut down power to that port for few seconds and restore it.
+
+To shutdown the port or restore power, press the push button associated with the port for a few seconds. 
+
+The power status of the port indicates with red LEDs, and green LEDs indicate USB port status. 

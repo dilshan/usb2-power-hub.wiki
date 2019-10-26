@@ -12,6 +12,6 @@ High power USB hub entry in _Ubuntu 18.04 LTS_ build:
 
 ![Ubuntu18 lsusb entry](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/hub-linux.JPG)
 
-High power USB hub entry in **Windows 10** device manager:
+High power USB hub entry in _Windows 10_ device manager:
 
 ![Windows 10  device manager](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/hub-windows10.JPG)

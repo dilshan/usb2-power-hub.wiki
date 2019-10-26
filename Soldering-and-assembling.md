@@ -17,4 +17,4 @@ After soldering the above components, connect the "_PICKit 3_" programmer to the
 
 Following the firmware upload, solder rest of the components to the PCB. 
 
-![Bottom side of the PCB.](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/usb-hub-pcb-bottom.jpg)
+![Bottom side of the PCB.](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/usb-hub-pcb-bottom2.jpg)

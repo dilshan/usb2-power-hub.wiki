@@ -1,1 +1,1 @@
-This USB hub needs an external power supply. The most recommended power source is regulated 12V 20A power supply. To establish a connection between PC and Hub, use shielded _USB Type-A to Type-B cable_.
+This USB hub needs an external power supply. The most recommended power source is regulated 12V - 20A power supply. To establish a connection between PC and Hub, use shielded _USB Type-A to Type-B cable_.

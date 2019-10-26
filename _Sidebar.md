@@ -6,3 +6,4 @@
 * [Usage instructions](https://github.com/dilshan/usb2-power-hub/wiki/Usage-instructions)
 * [Schematic](https://github.com/dilshan/usb2-power-hub/blob/master/kicad-design/schematic.pdf)
 * [Issues](https://github.com/dilshan/usb2-power-hub/issues)
+* [License](https://github.com/dilshan/usb2-power-hub/wiki/Licenses)

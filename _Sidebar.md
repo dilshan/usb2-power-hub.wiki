@@ -1,0 +1,8 @@
+* [Home](https://github.com/dilshan/usb2-power-hub/wiki)
+* [Bill of materials](https://github.com/dilshan/usb2-power-hub/wiki/Bill-of-materials)
+* [Printed circuit board](https://github.com/dilshan/usb2-power-hub/wiki/Printed-circuit-board)
+* [Soldering and assembling](https://github.com/dilshan/usb2-power-hub/wiki/Soldering-and-assembling)
+* [Building and flash firmware](https://github.com/dilshan/usb2-power-hub/wiki/Building-and-flash-firmware)
+* [Usage instructions](https://github.com/dilshan/usb2-power-hub/wiki/Usage-instructions)
+* [Schematic](https://github.com/dilshan/usb2-power-hub/blob/master/kicad-design/schematic.pdf)
+* [Issues](https://github.com/dilshan/usb2-power-hub/issues)

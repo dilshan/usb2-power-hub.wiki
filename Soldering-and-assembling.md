@@ -13,7 +13,7 @@ During soldering try to solder small SMD components first. To overcome most of t
    - **C6**
    - **J6**, **J7**
 
-After soldering the above components, connect the "_PICKit 3_" programmer to the J2 terminal and flash the U1 MCU. The programming procedure is described in the following section of the documentation.
+After soldering the above components, connect the "_PICKit 3_" programmer to the J2 terminal and flash the U1 MCU. The programming procedure is described in the [following section of the documentation](https://github.com/dilshan/usb2-power-hub/wiki/Building-and-flash-firmware).
 
 Following the firmware upload, solder rest of the components to the PCB. 
 

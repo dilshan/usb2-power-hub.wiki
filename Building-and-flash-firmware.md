@@ -21,3 +21,5 @@ At the programming stage, it is necessary to feed supply voltage to the PCB usin
 Before establishing PICKit3 connectivity, make sure to change the **J7**(_ISP-ENABLE_) jumper to position **2-3**. 
 
 After the above steps system is now ready to transfer the firmware. Microchip IPE appears with an uncomplicated UI, and the programming process is straightforward. Refer to the IPE documentation for more details.
+
+After downloading firmware, disconnect PICKit3 from PCB and restore the **J7** jumper to position **1-2**.

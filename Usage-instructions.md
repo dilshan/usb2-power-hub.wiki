@@ -7,3 +7,11 @@ Before connecting the power, verify the **J7** (_PMODE_) jumper is in position *
 ### Host configuration
 
 According to our observations, this USB hub works in both Linux and Windows operating systems without installing any additional device drivers. We test this Hub in _Ubuntu 18.04_, _Debian 10_, and _Windows 10_ operating systems, and in these systems, it works without configuring any additional system setting. 
+
+High power USB hub entry in _Ubuntu 18.04 LTS_ build:
+
+![Ubuntu18 lsusb entry](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/hub-linux.JPG)
+
+High power USB hub entry in **Windows 10** device manager:
+
+![Windows 10  device manager](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/hub-windows10.JPG)

@@ -18,6 +18,6 @@ To flash firmware connect _PICKit3_ programmer into PCB as illustrated below:
 
 At the programming stage, it is necessary to feed supply voltage to the PCB using an external +5V power supply. The most suggested power source is USB +5V output from PC or through mobile phone charging adapter.
 
-Before establishing PICKit3 connectivity, make sure to change the J7(ISP-ENABLE) jumper to position 2-3. 
+Before establishing PICKit3 connectivity, make sure to change the **J7**(_ISP-ENABLE_) jumper to position **2-3**. 
 
 After the above steps system is now ready to transfer the firmware. Microchip IPE appears with an uncomplicated UI, and the programming process is straightforward. Refer to the IPE documentation for more details.

@@ -22,6 +22,6 @@ Before establishing PICKit3 connectivity, make sure to change the **J7**(_PMODE_
 
 ![PMODE and ICSP jumpers](https://raw.githubusercontent.com/wiki/dilshan/usb2-power-hub/images/icsp-pmode-jumpers.JPG)
 
-After the above steps system is now ready to transfer the firmware. Microchip IPE appears with an uncomplicated UI, and the programming process is straightforward. Refer to the IPE documentation for more details.
+After the above steps system is now ready to transfer the firmware. Microchip IPE appears with an uncomplicated UI, and the [programming process is straightforward](https://www.youtube.com/watch?v=GLjbOkDdG6w). Refer to the [IPE documentation](https://www.microchip.com/mplab/mplab-integrated-programming-environment) for more details.
 
 After downloading firmware, disconnect PICKit3 from PCB and restore the **J7** jumper to position **1-2**.
